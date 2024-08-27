@@ -24,7 +24,7 @@ The **Godot Tiny MMO Demo** is a simple example of a multiplayer game using Godo
 
 ## Project Structure
 
-The project is divided into several key directories to keep client, server, and shared resources well-organized. Check out the [How to Export the Project](./How-to-export-the-project) guide to learn how to export the project for both client and server builds.
+The project is divided into several key directories to keep client, server, and shared resources well-organized.
 
 ### Key Directories:
 - **assets/**: Shared assets such as graphics and audio.
