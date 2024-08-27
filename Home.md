@@ -11,7 +11,7 @@ Here, you'll find helpful guides, explanations, and instructions for both the cl
 
 - [Introduction](#introduction)
 - [Project Structure](#project-structure)
-- [How to Export the Project](./How-to-export-the-project)
+- [How to Export the Project](https://github.com/SlayHorizon/godot-tiny-mmo-demo/wiki/Exporting-the-project)
 - [Additional Resources](#additional-resources)
 
 ---
@@ -36,7 +36,7 @@ The project is divided into several key directories to keep client, server, and 
 
 ## How to Export the Project
 
-Learn how to export your game correctly by following the steps in the [How to Export the Project](./How-to-export-the-project) guide. It will walk you through the export process for both the server and the client.
+Learn how to export your game correctly by following the steps in the [How to Export the Project](https://github.com/SlayHorizon/godot-tiny-mmo-demo/wiki/Exporting-the-project) guide. It will walk you through the export process for both the server and the client.
 
 ---
 
