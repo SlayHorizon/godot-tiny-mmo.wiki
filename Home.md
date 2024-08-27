@@ -27,7 +27,7 @@ The **Godot Tiny MMO Demo** is a simple example of a multiplayer game using Godo
 The project is divided into several key directories to keep client, server, and shared resources well-organized.
 
 ### Key Directories:
-- **assets/**: Shared assets such as graphics and audio.
+- **assets/**: Shared assets such as graphics and audio and other non-Godot-related files.
 - **client/**: Code and resources specific to the client.
 - **common/**: Resources shared between client and server.
 - **server/**: Server-side code and logic.
