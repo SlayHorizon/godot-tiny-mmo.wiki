@@ -28,7 +28,7 @@ The project is divided into several key directories to keep client, server, and 
 
 ### Key Directories:
 - **assets/**: Shared assets such as graphics and audio and other non-Godot-related files.
-- **client/**: Server-side code and logic.
+- **client/**: Client-side code and logic.
 - **common/**: Resources shared between client and server.
 - **server/**: Server-side code and logic.
 
