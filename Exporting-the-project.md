@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This guide can also be used for other multiplayer projects using a dedicated server approach.
+
 # Exporting the Project
 
 This Godot project contains both server and client components in the same codebase. However, when exporting, you'll typically want to exclude the server side from the client build and vice versa. This guide explains how to organize and export the project properly for both the server and the client.
