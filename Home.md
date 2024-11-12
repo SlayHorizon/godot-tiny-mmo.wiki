@@ -12,7 +12,7 @@ Here, you'll find helpful guides, explanations, and instructions for both the cl
 - [Introduction](#introduction)
 - [Project Structure](#project-structure)
 - [How to Export the Project](https://github.com/SlayHorizon/godot-tiny-mmo-demo/wiki/Exporting-the-project)
-- [Abusing "Customize Run Instances..." feature](https://github.com/SlayHorizon/godot-tiny-mmo-demo/wiki/Customize-run-instances)
+- [How to use "Customize Run Instances..."](https://github.com/SlayHorizon/godot-tiny-mmo/wiki/How-to-use-%22Customize-Run-Instances...%22)
 - [Additional Resources](#additional-resources)
 
 ---
