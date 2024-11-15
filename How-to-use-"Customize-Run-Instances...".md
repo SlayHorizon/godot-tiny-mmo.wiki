@@ -29,7 +29,7 @@ The tags for this project are:
 - **client**
 - **gateway-server**
 - **master-server**
-- **wordl-server**
+- **world-server**
 
 These tags are used in `source/common/main.gd` as follows:
 ```gdscript
