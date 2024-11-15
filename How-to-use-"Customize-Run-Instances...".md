@@ -29,15 +29,15 @@ The tags for this project are:
 - **client**
 - **gateway-server**
 - **master-server**
-- **game-server**
+- **wordl-server**
 
 These tags are used in `source/common/main.gd` as follows:
 ```gdscript
 func _ready() -> void:
 	if OS.has_feature("client"):
 		start_as_client()
-	elif OS.has_feature("game-server"):
-		start_as_game_server()
+	elif OS.has_feature("world-server"):
+		start_as_world_server()
 	elif OS.has_feature("gateway-server"):
 		start_as_gateway_server()
 	elif OS.has_feature("master-server"):
