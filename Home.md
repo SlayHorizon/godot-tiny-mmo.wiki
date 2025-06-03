@@ -1,3 +1,5 @@
+> [!CAUTION]  
+> This wiki isn't up to date, please now refer to this: [slayhorizon.github.io/godot-tiny-mmo/](https://slayhorizon.github.io/godot-tiny-mmo/)
 # Godot Tiny MMO Demo Wiki
 
 Welcome to the **Godot Tiny MMO Demo** wiki!  
